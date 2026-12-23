@@ -2,7 +2,7 @@
 
 Junior QA Engineer | Playwright (TypeScript) | Selenium (Java) | Manual Testing
 
-**Live site:** https://venkatachandu10.github.io/QA-by-Venkata-Chandu/
+**Live site:** https://github.com/Venkatachandu10/Venkata-Chandu-Automation-Portfolio
 
 ## Projects
 - [ERP Stocks Test Automation](https://github.com/Venkatachandu10/Playwright-ERP-Stocks-POM): Playwright, TypeScript, Allure, GitHub Actions
