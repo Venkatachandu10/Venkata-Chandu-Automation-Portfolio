@@ -1,6 +1,6 @@
 # Venkata Chandu Pitta: QA portfolio
 
-Junior QA Engineer | Playwright (TypeScript) | Selenium (Java) | Manual Testing
+Junior QA Engineer | Playwright (TypeScript) (JavaScript)| Selenium (Java) | Manual Testing
 
 **Live site:** https://github.com/Venkatachandu10/Venkata-Chandu-Automation-Portfolio
 
